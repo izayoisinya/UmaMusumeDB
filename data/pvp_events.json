@@ -89,18 +89,67 @@
       "weather": "曇",
       "going": "良"
     },
-    "team": [],
+    "team": [
+      {
+        "name": "セイウンスカイ",
+        "id": "uma_1789507386398_xpsma",
+        "winRate": null,
+        "placeRate": null,
+        "showRate": null,
+        "points": null,
+        "imagePath": null,
+        "results": {
+          "first": 0,
+          "second": 0,
+          "third": 0,
+          "other": 0,
+          "races": 0
+        }
+      },
+      {
+        "name": "ファレノプシス",
+        "id": "uma_1789656168925_e1y6s",
+        "winRate": null,
+        "placeRate": null,
+        "showRate": null,
+        "points": null,
+        "imagePath": null,
+        "results": {
+          "first": 0,
+          "second": 0,
+          "third": 0,
+          "other": 0,
+          "races": 0
+        }
+      },
+      {
+        "name": "キセキ",
+        "id": "uma_1798572098140_6af4t",
+        "winRate": null,
+        "placeRate": null,
+        "showRate": null,
+        "points": null,
+        "imagePath": null,
+        "results": {
+          "first": 0,
+          "second": 0,
+          "third": 0,
+          "other": 0,
+          "races": 0
+        }
+      }
+    ],
     "videoPath": null,
     "extraImages": [],
     "champions": {
       "tier": "grade",
       "reachedFinal": true,
-      "finalRound": null,
-      "rank": null
+      "finalRound": "A",
+      "rank": 1
     },
     "loh": null,
     "notes": "",
-    "savedAt": "2026-12-29T19:34:28.148Z"
+    "savedAt": "2026-12-29T19:52:08.667Z"
   },
   {
     "id": "pvp_1791585008688_ksdmm",
