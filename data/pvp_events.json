@@ -64,17 +64,48 @@
       "weather": "ランダム",
       "going": "ランダム"
     },
-    "team": [],
+    "team": [
+      {
+        "name": "セイウンスカイ",
+        "id": "uma_1789507346863_pg2yu",
+        "winRate": null,
+        "placeRate": null,
+        "showRate": null,
+        "points": null,
+        "imagePath": null,
+        "results": null
+      },
+      {
+        "name": "シュヴァルグラン",
+        "id": "uma_1789596394520_b85wu",
+        "winRate": null,
+        "placeRate": null,
+        "showRate": null,
+        "points": null,
+        "imagePath": null,
+        "results": null
+      },
+      {
+        "name": "キセキ",
+        "id": "uma_1798572098140_6af4t",
+        "winRate": null,
+        "placeRate": null,
+        "showRate": null,
+        "points": null,
+        "imagePath": null,
+        "results": null
+      }
+    ],
     "videoPath": null,
     "extraImages": [],
     "champions": null,
     "loh": {
-      "totalPoints": null,
-      "overallRank": null,
-      "rankTier": ""
+      "totalPoints": 30920,
+      "overallRank": 56938,
+      "rankTier": "プラチナ4"
     },
     "notes": "",
-    "savedAt": "2026-12-29T19:34:28.148Z"
+    "savedAt": "2026-12-29T19:58:04.882Z"
   },
   {
     "id": "pvp_1798572868148_77nnm",
