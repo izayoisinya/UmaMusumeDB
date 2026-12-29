@@ -124,49 +124,49 @@
       {
         "name": "セイウンスカイ",
         "id": "uma_1789507386398_xpsma",
-        "winRate": null,
-        "placeRate": null,
-        "showRate": null,
+        "winRate": 46.9,
+        "placeRate": 75.3,
+        "showRate": 91.4,
         "points": null,
         "imagePath": null,
         "results": {
-          "first": 0,
-          "second": 0,
-          "third": 0,
-          "other": 0,
-          "races": 0
+          "first": 38,
+          "second": 23,
+          "third": 13,
+          "other": 7,
+          "races": 81
         }
       },
       {
         "name": "ファレノプシス",
         "id": "uma_1789656168925_e1y6s",
-        "winRate": null,
-        "placeRate": null,
-        "showRate": null,
+        "winRate": 4.9,
+        "placeRate": 17.3,
+        "showRate": 33.3,
         "points": null,
         "imagePath": null,
         "results": {
-          "first": 0,
-          "second": 0,
-          "third": 0,
-          "other": 0,
-          "races": 0
+          "first": 4,
+          "second": 10,
+          "third": 13,
+          "other": 54,
+          "races": 81
         }
       },
       {
         "name": "キセキ",
         "id": "uma_1798572098140_6af4t",
-        "winRate": null,
-        "placeRate": null,
-        "showRate": null,
+        "winRate": 3.7,
+        "placeRate": 17.3,
+        "showRate": 42,
         "points": null,
         "imagePath": null,
         "results": {
-          "first": 0,
-          "second": 0,
-          "third": 0,
-          "other": 0,
-          "races": 0
+          "first": 3,
+          "second": 11,
+          "third": 20,
+          "other": 47,
+          "races": 81
         }
       }
     ],
