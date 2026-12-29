@@ -61,8 +61,8 @@
       "surface": "芝",
       "direction": "右回り",
       "season": "秋",
-      "weather": "晴",
-      "going": "良"
+      "weather": "ランダム",
+      "going": "ランダム"
     },
     "team": [],
     "videoPath": null,
@@ -73,7 +73,7 @@
       "overallRank": null,
       "rankTier": ""
     },
-    "notes": "天候・バ場状態はランダム",
+    "notes": "",
     "savedAt": "2026-12-29T19:34:28.148Z"
   },
   {
