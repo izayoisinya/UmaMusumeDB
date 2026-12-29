@@ -2238,5 +2238,99 @@
     ],
     "notes": "",
     "savedAt": "2026-09-28T20:30:16.067Z"
+  },
+  {
+    "id": "support_1798572435828_9ihzn",
+    "name": "マヤノトップガン",
+    "imagePath": null,
+    "types": [
+      "power"
+    ],
+    "skills": [
+      {
+        "name": "京都レース場○",
+        "type": "normal"
+      },
+      {
+        "name": "直線巧者",
+        "type": "normal"
+      },
+      {
+        "name": "地固め",
+        "type": "normal"
+      },
+      {
+        "name": "端緒",
+        "type": "normal"
+      },
+      {
+        "name": "比類なき",
+        "type": "normal"
+      },
+      {
+        "name": "活路を拓く！",
+        "type": "normal"
+      },
+      {
+        "name": "心惹かれて",
+        "type": "normal"
+      },
+      {
+        "name": "気持ちを乗せて",
+        "type": "normal"
+      },
+      {
+        "name": "巨歩",
+        "type": "normal"
+      },
+      {
+        "name": "存在感",
+        "type": "normal"
+      },
+      {
+        "name": "如才なし",
+        "type": "normal"
+      },
+      {
+        "name": "直感力",
+        "type": "normal"
+      },
+      {
+        "name": "主導権",
+        "type": "normal"
+      },
+      {
+        "name": "死力を尽くして",
+        "type": "normal"
+      }
+    ],
+    "eventSkills": [
+      {
+        "name": "英俊豪傑",
+        "type": "gold"
+      },
+      {
+        "name": "機転",
+        "type": "gold"
+      },
+      {
+        "name": "希代の才覚",
+        "type": "gold"
+      },
+      {
+        "name": "アドバンテージ",
+        "type": "gold"
+      },
+      {
+        "name": "アオハル点火・賢",
+        "type": "normal"
+      },
+      {
+        "name": "直線巧者",
+        "type": "normal"
+      }
+    ],
+    "notes": "",
+    "savedAt": "2026-12-29T19:27:15.828Z"
   }
 ]
