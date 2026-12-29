@@ -11550,5 +11550,317 @@
     },
     "notes": "",
     "savedAt": "2026-12-29T19:21:38.139Z"
+  },
+  {
+    "id": "uma_1798572140970_ie3x9",
+    "name": "ヴィルシーナ",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "高雅たれ、不撓たれ",
+        "type": "unique"
+      },
+      {
+        "name": "アガッてきた！",
+        "type": "gold"
+      },
+      {
+        "name": "ペースアップ",
+        "type": "normal"
+      },
+      {
+        "name": "シンパシー",
+        "type": "normal"
+      },
+      {
+        "name": "下り坂巧者",
+        "type": "normal"
+      },
+      {
+        "name": "素直な一歩",
+        "type": "normal"
+      },
+      {
+        "name": "燃ゆる魂",
+        "type": "gold"
+      },
+      {
+        "name": "灯を胸に",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "D",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "style": {
+      "nige": "A",
+      "senko": "A",
+      "sashi": "E",
+      "oikomi": "G"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 0,
+      "power": 14,
+      "guts": 8,
+      "wisdom": 8
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:22:20.970Z"
+  },
+  {
+    "id": "uma_1798572140971_i19vp",
+    "name": "フサイチパンドラ",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "ホップステップ・ゲッチュ♡",
+        "type": "unique"
+      },
+      {
+        "name": "右回り○",
+        "type": "normal"
+      },
+      {
+        "name": "キラーチューン",
+        "type": "gold"
+      },
+      {
+        "name": "テンポアップ",
+        "type": "normal"
+      },
+      {
+        "name": "真っ向勝負",
+        "type": "normal"
+      },
+      {
+        "name": "正面突破",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "E"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "G"
+    },
+    "style": {
+      "nige": "C",
+      "senko": "A",
+      "sashi": "B",
+      "oikomi": "F"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 10,
+      "power": 0,
+      "guts": 10,
+      "wisdom": 10
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:22:20.970Z"
+  },
+  {
+    "id": "uma_1798572140972_0ol03",
+    "name": "サイレンススズカ",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "水平線のその先へ",
+        "type": "unique"
+      },
+      {
+        "name": "直線回復",
+        "type": "normal"
+      },
+      {
+        "name": "脱出術",
+        "type": "gold"
+      },
+      {
+        "name": "急ぎ足",
+        "type": "normal"
+      },
+      {
+        "name": "逃げコーナー○",
+        "type": "normal"
+      },
+      {
+        "name": "尻尾上がり",
+        "type": "normal"
+      },
+      {
+        "name": "誰より前へ！",
+        "type": "gold"
+      },
+      {
+        "name": "一番乗り",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "D",
+      "mile": "A",
+      "medium": "A",
+      "long": "E"
+    },
+    "style": {
+      "nige": "A",
+      "senko": "C",
+      "sashi": "E",
+      "oikomi": "G"
+    },
+    "growth": {
+      "speed": 15,
+      "stamina": 15,
+      "power": 0,
+      "guts": 0,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:22:20.970Z"
+  },
+  {
+    "id": "uma_1798572140973_bjbdv",
+    "name": "ナリタトップロード",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "一杯全力、お届けします！",
+        "type": "unique"
+      },
+      {
+        "name": "スタミナキープ",
+        "type": "normal"
+      },
+      {
+        "name": "バイブス上昇",
+        "type": "normal"
+      },
+      {
+        "name": "快刀乱麻",
+        "type": "gold"
+      },
+      {
+        "name": "思い切り",
+        "type": "normal"
+      },
+      {
+        "name": "エネルギッシュ",
+        "type": "gold"
+      },
+      {
+        "name": "張り切り",
+        "type": "normal"
+      },
+      {
+        "name": "余勢を駆って",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "style": {
+      "nige": "F",
+      "senko": "A",
+      "sashi": "B",
+      "oikomi": "D"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 5,
+      "power": 10,
+      "guts": 0,
+      "wisdom": 15
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:22:20.970Z"
+  },
+  {
+    "id": "uma_1798572140974_h3q8t",
+    "name": "ウインバリアシオン",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "舞いて踊りて天翔けの夢",
+        "type": "unique"
+      },
+      {
+        "name": "仕掛け抜群",
+        "type": "normal"
+      },
+      {
+        "name": "シンパシー",
+        "type": "normal"
+      },
+      {
+        "name": "推力十分",
+        "type": "normal"
+      },
+      {
+        "name": "烈火の如く",
+        "type": "gold"
+      },
+      {
+        "name": "急襲",
+        "type": "normal"
+      },
+      {
+        "name": "沸き立つ感情",
+        "type": "gold"
+      },
+      {
+        "name": "想いのままに",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "E",
+      "medium": "A",
+      "long": "A"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "E",
+      "sashi": "A",
+      "oikomi": "A"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 8,
+      "power": 14,
+      "guts": 8,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:22:20.970Z"
   }
 ]
