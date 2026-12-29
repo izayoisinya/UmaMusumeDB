@@ -11230,5 +11230,325 @@
     },
     "notes": "",
     "savedAt": "2026-12-29T19:20:35.923Z"
+  },
+  {
+    "id": "uma_1798572098139_avf6k",
+    "name": "ナリタトップロード",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "Road to Glory",
+        "type": "unique"
+      },
+      {
+        "name": "良バ場の鬼",
+        "type": "gold"
+      },
+      {
+        "name": "良バ場○",
+        "type": "normal"
+      },
+      {
+        "name": "長距離直線○",
+        "type": "normal"
+      },
+      {
+        "name": "真打",
+        "type": "gold"
+      },
+      {
+        "name": "影打",
+        "type": "normal"
+      },
+      {
+        "name": "抜かりなし",
+        "type": "normal"
+      },
+      {
+        "name": "本領発揮",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "style": {
+      "nige": "F",
+      "senko": "A",
+      "sashi": "B",
+      "oikomi": "D"
+    },
+    "growth": {
+      "speed": 20,
+      "stamina": 10,
+      "power": 0,
+      "guts": 0,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:21:38.139Z"
+  },
+  {
+    "id": "uma_1798572098140_6af4t",
+    "name": "キセキ",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "想像×創造＝∞",
+        "type": "unique"
+      },
+      {
+        "name": "道悪○",
+        "type": "normal"
+      },
+      {
+        "name": "危険回避",
+        "type": "normal"
+      },
+      {
+        "name": "インスピレーション",
+        "type": "gold"
+      },
+      {
+        "name": "溢れる情熱",
+        "type": "normal"
+      },
+      {
+        "name": "光明",
+        "type": "normal"
+      },
+      {
+        "name": "一世一代",
+        "type": "gold"
+      },
+      {
+        "name": "ここ一番",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "style": {
+      "nige": "A",
+      "senko": "B",
+      "sashi": "A",
+      "oikomi": "E"
+    },
+    "growth": {
+      "speed": 10,
+      "stamina": 0,
+      "power": 0,
+      "guts": 10,
+      "wisdom": 10
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:21:38.139Z"
+  },
+  {
+    "id": "uma_1798572098141_bsqrc",
+    "name": "ナリタブライアン",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "灰色の臨界点",
+        "type": "unique"
+      },
+      {
+        "name": "春ウマ娘○",
+        "type": "normal"
+      },
+      {
+        "name": "深呼吸",
+        "type": "normal"
+      },
+      {
+        "name": "抜かりなし",
+        "type": "normal"
+      },
+      {
+        "name": "猛追",
+        "type": "gold"
+      },
+      {
+        "name": "食らいつき",
+        "type": "normal"
+      },
+      {
+        "name": "怪物",
+        "type": "gold"
+      },
+      {
+        "name": "本領発揮",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "F",
+      "mile": "B",
+      "medium": "A",
+      "long": "A"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "A",
+      "sashi": "A",
+      "oikomi": "D"
+    },
+    "growth": {
+      "speed": 10,
+      "stamina": 10,
+      "power": 0,
+      "guts": 10,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:21:38.139Z"
+  },
+  {
+    "id": "uma_1798572098142_41gew",
+    "name": "ドリームジャーニー",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "夢寐に見る銀世界",
+        "type": "unique"
+      },
+      {
+        "name": "追込直線○",
+        "type": "normal"
+      },
+      {
+        "name": "スリップストリーム",
+        "type": "normal"
+      },
+      {
+        "name": "一網打尽",
+        "type": "gold"
+      },
+      {
+        "name": "ごぼう抜き",
+        "type": "normal"
+      },
+      {
+        "name": "肉薄",
+        "type": "gold"
+      },
+      {
+        "name": "影踏み",
+        "type": "normal"
+      },
+      {
+        "name": "覇気十分",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "F",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "G",
+      "sashi": "A",
+      "oikomi": "A"
+    },
+    "growth": {
+      "speed": 20,
+      "stamina": 10,
+      "power": 0,
+      "guts": 0,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:21:38.139Z"
+  },
+  {
+    "id": "uma_1798572098143_09vr4",
+    "name": "デアリングタクト",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "灰雪の冠",
+        "type": "unique"
+      },
+      {
+        "name": "独立独歩",
+        "type": "gold"
+      },
+      {
+        "name": "押し通る！",
+        "type": "normal"
+      },
+      {
+        "name": "好戦的",
+        "type": "normal"
+      },
+      {
+        "name": "阿吽の呼吸",
+        "type": "normal"
+      },
+      {
+        "name": "連綿",
+        "type": "normal"
+      },
+      {
+        "name": "ワイルドハント",
+        "type": "gold"
+      },
+      {
+        "name": "静寂を裂いて",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "F",
+      "mile": "A",
+      "medium": "A",
+      "long": "F"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "D",
+      "sashi": "A",
+      "oikomi": "F"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 0,
+      "power": 10,
+      "guts": 10,
+      "wisdom": 10
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:21:38.139Z"
   }
 ]
