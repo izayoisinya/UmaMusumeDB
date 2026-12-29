@@ -1,5 +1,57 @@
 [
   {
+    "id": "pvp_1798572909733_rnsyr",
+    "month": "2027-01",
+    "eventType": "champions",
+    "raceCondition": {
+      "location": "中山",
+      "distance": 2500,
+      "surface": "芝",
+      "direction": "右回り",
+      "season": "冬",
+      "weather": "晴",
+      "going": "良"
+    },
+    "team": [],
+    "videoPath": null,
+    "extraImages": [],
+    "champions": {
+      "tier": "grade",
+      "reachedFinal": true,
+      "finalRound": null,
+      "rank": null
+    },
+    "loh": null,
+    "notes": "1/26開催（旧12月チャンミ）",
+    "savedAt": "2026-12-29T19:35:09.732Z"
+  },
+  {
+    "id": "pvp_1798572909732_7v0a6",
+    "month": "2027-01",
+    "eventType": "champions",
+    "raceCondition": {
+      "location": "東京",
+      "distance": 2400,
+      "surface": "芝",
+      "direction": "左回り",
+      "season": "冬",
+      "weather": "晴",
+      "going": "良"
+    },
+    "team": [],
+    "videoPath": null,
+    "extraImages": [],
+    "champions": {
+      "tier": "grade",
+      "reachedFinal": true,
+      "finalRound": null,
+      "rank": null
+    },
+    "loh": null,
+    "notes": "1/7開催",
+    "savedAt": "2026-12-29T19:35:09.732Z"
+  },
+  {
     "id": "pvp_1798572868149_i6vea",
     "month": "2026-11",
     "eventType": "loh",
