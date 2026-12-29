@@ -10910,5 +10910,325 @@
     },
     "notes": "",
     "savedAt": "2026-09-19T14:23:08.169Z"
+  },
+  {
+    "id": "uma_1798572035923_v5gll",
+    "name": "ダンツフレーム",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "照らすのはわたしの焔",
+        "type": "unique"
+      },
+      {
+        "name": "真っ向勝負",
+        "type": "normal"
+      },
+      {
+        "name": "しとやかな足取り",
+        "type": "normal"
+      },
+      {
+        "name": "初志貫徹",
+        "type": "gold"
+      },
+      {
+        "name": "揺るがぬ信念",
+        "type": "normal"
+      },
+      {
+        "name": "みなぎる闘志",
+        "type": "normal"
+      },
+      {
+        "name": "燃ゆる魂",
+        "type": "gold"
+      },
+      {
+        "name": "灯を胸に",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "short": "E",
+      "mile": "B",
+      "medium": "A",
+      "long": "D"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "A",
+      "sashi": "B",
+      "oikomi": "D"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 10,
+      "power": 0,
+      "guts": 20,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:20:35.923Z"
+  },
+  {
+    "id": "uma_1798572035924_bkgx8",
+    "name": "ローズキングダム",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "エバヌイスマンの大号令",
+        "type": "unique"
+      },
+      {
+        "name": "しとやかな足取り",
+        "type": "normal"
+      },
+      {
+        "name": "会心の一歩",
+        "type": "normal"
+      },
+      {
+        "name": "十全十美",
+        "type": "gold"
+      },
+      {
+        "name": "品行方正",
+        "type": "normal"
+      },
+      {
+        "name": "不抜の気概",
+        "type": "gold"
+      },
+      {
+        "name": "気丈な姿勢",
+        "type": "normal"
+      },
+      {
+        "name": "余勢を駆って",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "C"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "A",
+      "sashi": "B",
+      "oikomi": "G"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 0,
+      "power": 10,
+      "guts": 10,
+      "wisdom": 10
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:20:35.923Z"
+  },
+  {
+    "id": "uma_1798572035925_a90y3",
+    "name": "イクノディクタス",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "千歳、廻りて",
+        "type": "unique"
+      },
+      {
+        "name": "雲蒸竜変",
+        "type": "gold"
+      },
+      {
+        "name": "自信家",
+        "type": "normal"
+      },
+      {
+        "name": "流星光底",
+        "type": "gold"
+      },
+      {
+        "name": "飛躍の予感",
+        "type": "normal"
+      },
+      {
+        "name": "正面突破",
+        "type": "normal"
+      },
+      {
+        "name": "アグレッシブ",
+        "type": "normal"
+      },
+      {
+        "name": "力業",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "D",
+      "mile": "A",
+      "medium": "A",
+      "long": "D"
+    },
+    "style": {
+      "nige": "D",
+      "senko": "A",
+      "sashi": "A",
+      "oikomi": "D"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 10,
+      "power": 10,
+      "guts": 10,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:20:35.923Z"
+  },
+  {
+    "id": "uma_1798572035926_fc4rt",
+    "name": "サトノクラウン",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "Reversal Illusion",
+        "type": "unique"
+      },
+      {
+        "name": "道悪○",
+        "type": "normal"
+      },
+      {
+        "name": "迅速果断",
+        "type": "gold"
+      },
+      {
+        "name": "位置取り押し上げ",
+        "type": "normal"
+      },
+      {
+        "name": "中距離コーナー○",
+        "type": "normal"
+      },
+      {
+        "name": "起死回生",
+        "type": "gold"
+      },
+      {
+        "name": "ワンチャンス",
+        "type": "normal"
+      },
+      {
+        "name": "自信家",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "E"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "B",
+      "sashi": "A",
+      "oikomi": "D"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 0,
+      "power": 15,
+      "guts": 15,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:20:35.923Z"
+  },
+  {
+    "id": "uma_1798572035927_as7h0",
+    "name": "サウンズオブアース",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "ケ・ピアチェーヴォレ！",
+        "type": "unique"
+      },
+      {
+        "name": "テンポアップ",
+        "type": "normal"
+      },
+      {
+        "name": "ルミネセンス",
+        "type": "gold"
+      },
+      {
+        "name": "イグニッション",
+        "type": "normal"
+      },
+      {
+        "name": "探求心",
+        "type": "normal"
+      },
+      {
+        "name": "活路を拓く！",
+        "type": "normal"
+      },
+      {
+        "name": "開花",
+        "type": "gold"
+      },
+      {
+        "name": "目覚めの時",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "F",
+      "medium": "A",
+      "long": "A"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "A",
+      "sashi": "A",
+      "oikomi": "E"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 14,
+      "power": 8,
+      "guts": 8,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-29T19:20:35.923Z"
   }
 ]
