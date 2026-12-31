@@ -118,5 +118,29 @@
     "voice": 13704,
     "totalFans": 3525635940,
     "savedAt": "2026-12-29T19:14:24.348Z"
+  },
+  {
+    "id": "progress_1798731722660_8k1rc",
+    "date": "2027-01-01",
+    "trainingCount": 6711,
+    "goodEndCount": 112,
+    "bestScore": 85660,
+    "raisedUma": 186,
+    "g1Wins": 44,
+    "g2Wins": 44,
+    "g3Wins": 76,
+    "exWins": 172,
+    "teamClass": 6,
+    "teamBestScore": 6511731,
+    "teamWins": 6914,
+    "mainStory": 169,
+    "umaStory": 866,
+    "supportCards": 500,
+    "songs": 52,
+    "staging": 748,
+    "gallery": 12251,
+    "voice": 13815,
+    "totalFans": 3576602514,
+    "savedAt": "2026-12-31T15:42:02.660Z"
   }
 ]
