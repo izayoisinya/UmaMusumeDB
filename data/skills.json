@@ -15,6 +15,19 @@
     "savedAt": "2026-09-22T18:54:52.617Z"
   },
   {
+    "id": "skill_1798572519696_efe5w",
+    "name": "アオハル点火・賢",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.696Z"
+  },
+  {
     "id": "skill_1790103292613_867gk",
     "name": "アガッてきた！",
     "effect": "",
@@ -73,6 +86,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.614Z"
+  },
+  {
+    "id": "skill_1798572519696_7lu6r",
+    "name": "アドバンテージ",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.696Z"
   },
   {
     "id": "skill_1790103292617_0kteq",
@@ -232,6 +258,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.617Z"
+  },
+  {
+    "id": "skill_1798572519693_gctie",
+    "name": "インスピレーション",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292612_gr981",
@@ -1694,6 +1733,19 @@
     "savedAt": "2026-09-22T18:54:52.615Z"
   },
   {
+    "id": "skill_1798572519693_t72iy",
+    "name": "ワイルドハント",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
+  },
+  {
     "id": "skill_1790103292615_yg0hw",
     "name": "ワンチャンス",
     "effect": "",
@@ -1709,6 +1761,19 @@
     ],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.615Z"
+  },
+  {
+    "id": "skill_1798572519693_673go",
+    "name": "阿吽の呼吸",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292618_z0b6j",
@@ -1932,6 +1997,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.615Z"
+  },
+  {
+    "id": "skill_1798572519693_mmo8b",
+    "name": "一世一代",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292616_ltv6s",
@@ -2284,6 +2362,19 @@
     "savedAt": "2026-09-22T18:54:52.614Z"
   },
   {
+    "id": "skill_1798572519696_3y83o",
+    "name": "英俊豪傑",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.696Z"
+  },
+  {
     "id": "skill_1790103292616_scvjp",
     "name": "鋭い眼光",
     "effect": "",
@@ -2604,6 +2695,19 @@
     "savedAt": "2026-09-22T18:54:52.616Z"
   },
   {
+    "id": "skill_1798572519693_ssqeb",
+    "name": "快刀乱麻",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
+  },
+  {
     "id": "skill_1790103292614_a3ebe",
     "name": "怪物",
     "effect": "",
@@ -2636,6 +2740,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.618Z"
+  },
+  {
+    "id": "skill_1798572519693_x0yvk",
+    "name": "開花",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292614_6clwb",
@@ -2797,6 +2914,32 @@
     "savedAt": "2026-09-22T18:54:52.617Z"
   },
   {
+    "id": "skill_1798572519696_yj5dd",
+    "name": "希代の才覚",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.696Z"
+  },
+  {
+    "id": "skill_1798572519696_08tq2",
+    "name": "機転",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.696Z"
+  },
+  {
     "id": "skill_1790103292617_c4s2r",
     "name": "気の向くままに",
     "effect": "",
@@ -2893,6 +3036,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.618Z"
+  },
+  {
+    "id": "skill_1798572519693_1qzyd",
+    "name": "気丈な姿勢",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292612_av045",
@@ -4225,6 +4381,19 @@
     "savedAt": "2026-09-22T18:54:52.615Z"
   },
   {
+    "id": "skill_1798572519695_yqatk",
+    "name": "死力を尽くして",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.695Z"
+  },
+  {
     "id": "skill_1790103292619_4c1tk",
     "name": "私の足取り",
     "effect": "",
@@ -4363,6 +4532,19 @@
     ],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.616Z"
+  },
+  {
+    "id": "skill_1798572519695_yj3i1",
+    "name": "主導権",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.695Z"
   },
   {
     "id": "skill_1790103292616_5z0xm",
@@ -4549,6 +4731,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.618Z"
+  },
+  {
+    "id": "skill_1798572519692_je6ed",
+    "name": "初志貫徹",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.692Z"
   },
   {
     "id": "skill_1790103292615_dndvc",
@@ -5171,6 +5366,19 @@
     "savedAt": "2026-09-22T18:54:52.616Z"
   },
   {
+    "id": "skill_1798572519693_tsgl2",
+    "name": "正面突破",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
+  },
+  {
     "id": "skill_1790103292618_n00jk",
     "name": "清麗高雅",
     "effect": "",
@@ -5250,6 +5458,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.618Z"
+  },
+  {
+    "id": "skill_1798572519693_gla9b",
+    "name": "静寂を裂いて",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292616_o7m0p",
@@ -5879,6 +6100,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.617Z"
+  },
+  {
+    "id": "skill_1798572519693_aepn0",
+    "name": "想いのままに",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292616_lvxlh",
@@ -6600,6 +6834,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.615Z"
+  },
+  {
+    "id": "skill_1798572519695_h7ggd",
+    "name": "直感力",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.695Z"
   },
   {
     "id": "skill_1790103292613_yc9t4",
@@ -7393,6 +7640,19 @@
     "savedAt": "2026-09-22T18:54:52.613Z"
   },
   {
+    "id": "skill_1798572519693_rmicl",
+    "name": "独立独歩",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
+  },
+  {
     "id": "skill_1790103292614_0cw56",
     "name": "読解力",
     "effect": "",
@@ -7589,6 +7849,19 @@
     "savedAt": "2026-09-22T18:54:52.616Z"
   },
   {
+    "id": "skill_1798572519695_65g0d",
+    "name": "如才なし",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.695Z"
+  },
+  {
     "id": "skill_1790103292616_cis4o",
     "name": "熱情",
     "effect": "",
@@ -7602,6 +7875,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.616Z"
+  },
+  {
+    "id": "skill_1798572519693_0ent7",
+    "name": "燃ゆる魂",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292614_8f0v6",
@@ -8022,6 +8308,19 @@
     "savedAt": "2026-09-22T18:54:52.617Z"
   },
   {
+    "id": "skill_1798572519693_2y2jv",
+    "name": "不抜の気概",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
+  },
+  {
     "id": "skill_1790103292614_sxm77",
     "name": "布陣",
     "effect": "",
@@ -8133,6 +8432,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.616Z"
+  },
+  {
+    "id": "skill_1798572519693_mvr2e",
+    "name": "沸き立つ感情",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292619_egnf2",
@@ -8410,6 +8722,19 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.618Z"
+  },
+  {
+    "id": "skill_1798572519693_v2fqa",
+    "name": "猛追",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292617_0otk9",
@@ -8754,6 +9079,19 @@
     "savedAt": "2026-09-22T18:54:52.614Z"
   },
   {
+    "id": "skill_1798572519693_qntr1",
+    "name": "揺るがぬ信念",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
+  },
+  {
     "id": "skill_1790103292616_79s3x",
     "name": "遥か先へ",
     "effect": "",
@@ -8879,6 +9217,19 @@
     "savedAt": "2026-09-22T18:54:52.613Z"
   },
   {
+    "id": "skill_1798572519693_a8q52",
+    "name": "良バ場の鬼",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
+  },
+  {
     "id": "skill_1790103292617_79ndc",
     "name": "力の限り",
     "effect": "",
@@ -8964,6 +9315,19 @@
     "lowerSkill": "冷静"
   },
   {
+    "id": "skill_1798572519693_mqdun",
+    "name": "烈火の如く",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
+  },
+  {
     "id": "skill_1790103292614_qe5ns",
     "name": "烈風一閃",
     "effect": "",
@@ -8996,6 +9360,19 @@
     "notes": "",
     "savedAt": "2026-09-22T18:54:52.618Z",
     "lowerSkill": "端緒"
+  },
+  {
+    "id": "skill_1798572519693_4vv4s",
+    "name": "連綿",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-29T19:28:39.693Z"
   },
   {
     "id": "skill_1790103292617_xqt7s",
@@ -9063,21 +9440,8 @@
     "savedAt": "2026-09-22T18:54:52.616Z"
   },
   {
-    "id": "skill_1798572519692_je6ed",
-    "name": "初志貫徹",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.692Z"
-  },
-  {
-    "id": "skill_1798572519693_qntr1",
-    "name": "揺るがぬ信念",
+    "id": "skill_1798744595027_hhjej",
+    "name": "いざ我が道へ！",
     "effect": "",
     "categories": [],
     "rarities": [
@@ -9086,11 +9450,11 @@
     "styles": [],
     "distances": [],
     "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
+    "savedAt": "2026-12-31T19:16:35.027Z"
   },
   {
-    "id": "skill_1798572519693_0ent7",
-    "name": "燃ゆる魂",
+    "id": "skill_1798744595027_cf77z",
+    "name": "躍進の萌芽",
     "effect": "",
     "categories": [],
     "rarities": [
@@ -9099,24 +9463,11 @@
     "styles": [],
     "distances": [],
     "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
+    "savedAt": "2026-12-31T19:16:35.027Z"
   },
   {
-    "id": "skill_1798572519693_2y2jv",
-    "name": "不抜の気概",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_1qzyd",
-    "name": "気丈な姿勢",
+    "id": "skill_1798744595027_ijj1l",
+    "name": "着実な一歩",
     "effect": "",
     "categories": [],
     "rarities": [
@@ -9125,11 +9476,24 @@
     "styles": [],
     "distances": [],
     "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
+    "savedAt": "2026-12-31T19:16:35.027Z"
   },
   {
-    "id": "skill_1798572519693_tsgl2",
-    "name": "正面突破",
+    "id": "skill_1798744595027_qa9ct",
+    "name": "積土成山",
+    "effect": "",
+    "categories": [],
+    "rarities": [
+      "SR"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2026-12-31T19:16:35.027Z"
+  },
+  {
+    "id": "skill_1798744595027_hqypy",
+    "name": "研鑽の果て",
     "effect": "",
     "categories": [],
     "rarities": [
@@ -9138,89 +9502,11 @@
     "styles": [],
     "distances": [],
     "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
+    "savedAt": "2026-12-31T19:16:35.027Z"
   },
   {
-    "id": "skill_1798572519693_x0yvk",
-    "name": "開花",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_a8q52",
-    "name": "良バ場の鬼",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_gctie",
-    "name": "インスピレーション",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_mmo8b",
-    "name": "一世一代",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_v2fqa",
-    "name": "猛追",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_rmicl",
-    "name": "独立独歩",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_673go",
-    "name": "阿吽の呼吸",
+    "id": "skill_1798744595027_jby7s",
+    "name": "超集中",
     "effect": "",
     "categories": [],
     "rarities": [
@@ -9229,214 +9515,6 @@
     "styles": [],
     "distances": [],
     "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_4vv4s",
-    "name": "連綿",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "R"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_t72iy",
-    "name": "ワイルドハント",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_gla9b",
-    "name": "静寂を裂いて",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "R"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_ssqeb",
-    "name": "快刀乱麻",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_mqdun",
-    "name": "烈火の如く",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_mvr2e",
-    "name": "沸き立つ感情",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519693_aepn0",
-    "name": "想いのままに",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "R"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.693Z"
-  },
-  {
-    "id": "skill_1798572519695_65g0d",
-    "name": "如才なし",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "R"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.695Z"
-  },
-  {
-    "id": "skill_1798572519695_h7ggd",
-    "name": "直感力",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "R"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.695Z"
-  },
-  {
-    "id": "skill_1798572519695_yj3i1",
-    "name": "主導権",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "R"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.695Z"
-  },
-  {
-    "id": "skill_1798572519695_yqatk",
-    "name": "死力を尽くして",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "R"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.695Z"
-  },
-  {
-    "id": "skill_1798572519696_3y83o",
-    "name": "英俊豪傑",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.696Z"
-  },
-  {
-    "id": "skill_1798572519696_08tq2",
-    "name": "機転",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.696Z"
-  },
-  {
-    "id": "skill_1798572519696_yj5dd",
-    "name": "希代の才覚",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.696Z"
-  },
-  {
-    "id": "skill_1798572519696_7lu6r",
-    "name": "アドバンテージ",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "SR"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.696Z"
-  },
-  {
-    "id": "skill_1798572519696_efe5w",
-    "name": "アオハル点火・賢",
-    "effect": "",
-    "categories": [],
-    "rarities": [
-      "R"
-    ],
-    "styles": [],
-    "distances": [],
-    "notes": "",
-    "savedAt": "2026-12-29T19:28:39.696Z"
+    "savedAt": "2026-12-31T19:16:35.027Z"
   }
 ]
