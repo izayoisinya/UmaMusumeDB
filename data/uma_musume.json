@@ -11637,6 +11637,14 @@
         "type": "normal"
       },
       {
+        "name": "直滑降",
+        "type": "normal"
+      },
+      {
+        "name": "鍔迫り合い",
+        "type": "gold"
+      },
+      {
         "name": "真っ向勝負",
         "type": "normal"
       },
@@ -11862,5 +11870,133 @@
     },
     "notes": "",
     "savedAt": "2026-12-29T19:22:20.970Z"
+  },
+  {
+    "id": "uma_1798733431792_s2exe",
+    "name": "アイネスフウジン",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "全力全開！サイクロン",
+        "type": "unique"
+      },
+      {
+        "name": "ポジションセンス",
+        "type": "normal"
+      },
+      {
+        "name": "お先に失礼っ！",
+        "type": "gold"
+      },
+      {
+        "name": "遊びはおしまいっ！",
+        "type": "normal"
+      },
+      {
+        "name": "誰より前へ！",
+        "type": "gold"
+      },
+      {
+        "name": "一番乗り",
+        "type": "normal"
+      },
+      {
+        "name": "追い風に乗って",
+        "type": "normal"
+      },
+      {
+        "name": "抜きん出る一歩",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "C"
+    },
+    "style": {
+      "nige": "A",
+      "senko": "C",
+      "sashi": "G",
+      "oikomi": "G"
+    },
+    "growth": {
+      "speed": 12,
+      "stamina": 0,
+      "power": 10,
+      "guts": 8,
+      "wisdom": 0
+    },
+    "notes": "",
+    "savedAt": "2026-12-31T16:10:31.792Z"
+  },
+  {
+    "id": "uma_1798733431793_b07od",
+    "name": "モーリス",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "一心一意",
+        "type": "unique"
+      },
+      {
+        "name": "好戦的",
+        "type": "normal"
+      },
+      {
+        "name": "いざ我が道へ！",
+        "type": "normal"
+      },
+      {
+        "name": "躍進の萌芽",
+        "type": "gold"
+      },
+      {
+        "name": "着実な一歩",
+        "type": "normal"
+      },
+      {
+        "name": "積土成山",
+        "type": "gold"
+      },
+      {
+        "name": "研鑽の果て",
+        "type": "normal"
+      },
+      {
+        "name": "超集中",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "D",
+      "mile": "A",
+      "medium": "A",
+      "long": "F"
+    },
+    "style": {
+      "nige": "G",
+      "senko": "A",
+      "sashi": "A",
+      "oikomi": "C"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 0,
+      "power": 10,
+      "guts": 0,
+      "wisdom": 20
+    },
+    "notes": "",
+    "savedAt": "2026-12-31T16:10:31.792Z"
   }
 ]
