@@ -11998,5 +11998,69 @@
     },
     "notes": "",
     "savedAt": "2026-12-31T16:10:31.792Z"
+  },
+  {
+    "id": "uma_1798838148997_8zm9g",
+    "name": "ビリーヴ",
+    "imagePath": null,
+    "skills": [
+      {
+        "name": "念い、信ずればこそ",
+        "type": "unique"
+      },
+      {
+        "name": "左回り○",
+        "type": "normal"
+      },
+      {
+        "name": "先行コーナー○",
+        "type": "normal"
+      },
+      {
+        "name": "真っ向勝負",
+        "type": "normal"
+      },
+      {
+        "name": "アンストッパブル",
+        "type": "gold"
+      },
+      {
+        "name": "攻めの姿勢",
+        "type": "normal"
+      },
+      {
+        "name": "百戦錬磨",
+        "type": "gold"
+      },
+      {
+        "name": "練達の一歩",
+        "type": "normal"
+      }
+    ],
+    "track": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "short": "A",
+      "mile": "D",
+      "medium": "G",
+      "long": "G"
+    },
+    "style": {
+      "nige": "D",
+      "senko": "A",
+      "sashi": "D",
+      "oikomi": "G"
+    },
+    "growth": {
+      "speed": 0,
+      "stamina": 0,
+      "power": 10,
+      "guts": 10,
+      "wisdom": 10
+    },
+    "notes": "",
+    "savedAt": "2027-01-01T21:15:48.997Z"
   }
 ]
