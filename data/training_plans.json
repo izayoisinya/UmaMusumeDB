@@ -65,8 +65,52 @@
             "redFactor": null,
             "ancestorFactors": null
           },
-          null,
-          null,
+          {
+            "id": "uma_1789655823584_jy9tb",
+            "name": "エピファネイア",
+            "manual": false,
+            "track": {
+              "turf": "A",
+              "dirt": "G"
+            },
+            "distance": {
+              "short": "G",
+              "mile": "E",
+              "medium": "A",
+              "long": "A"
+            },
+            "style": {
+              "nige": "D",
+              "senko": "A",
+              "sashi": "B",
+              "oikomi": "G"
+            },
+            "redFactor": null,
+            "ancestorFactors": null
+          },
+          {
+            "id": "uma_1789589419069_syoa2",
+            "name": "キタサンブラック",
+            "manual": false,
+            "track": {
+              "turf": "A",
+              "dirt": "G"
+            },
+            "distance": {
+              "short": "E",
+              "mile": "C",
+              "medium": "A",
+              "long": "A"
+            },
+            "style": {
+              "nige": "A",
+              "senko": "B",
+              "sashi": "C",
+              "oikomi": "G"
+            },
+            "redFactor": null,
+            "ancestorFactors": null
+          },
           null,
           null,
           null,
