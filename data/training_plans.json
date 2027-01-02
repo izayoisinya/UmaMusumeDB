@@ -1,5 +1,175 @@
 [
   {
+    "id": "training_1798750573712_ya27g",
+    "month": "2027-01",
+    "title": "ジャパンカップチャンミ",
+    "status": "not_started",
+    "eventType": "champions",
+    "raceCondition": {
+      "location": "東京",
+      "distance": 2400,
+      "surface": "芝",
+      "direction": "左回り",
+      "season": "冬",
+      "weather": "晴",
+      "going": "良"
+    },
+    "characters": [
+      {
+        "id": "uma_1789507386398_xpsma",
+        "name": "セイウンスカイ"
+      },
+      {
+        "id": "uma_1798572098140_6af4t",
+        "name": "キセキ"
+      },
+      {
+        "id": "uma_1798572140970_ie3x9",
+        "name": "ヴィルシーナ"
+      }
+    ],
+    "notes": "1/7開催",
+    "savedAt": "2027-01-02T08:57:11.108Z"
+  },
+  {
+    "id": "training_1798750573713_agayv",
+    "month": "2027-01",
+    "title": "有馬記念チャンミ",
+    "status": "not_started",
+    "eventType": "champions",
+    "raceCondition": {
+      "location": "中山",
+      "distance": 2500,
+      "surface": "芝",
+      "direction": "右回り",
+      "season": "冬",
+      "weather": "晴",
+      "going": "良"
+    },
+    "characters": [],
+    "notes": "1/26開催（旧12月チャンミ）",
+    "savedAt": "2026-12-31T20:56:13.712Z"
+  },
+  {
+    "id": "training_1798750573714_idg2v",
+    "month": "2027-02",
+    "title": "船橋LoH",
+    "status": "not_started",
+    "eventType": "loh",
+    "raceCondition": {
+      "location": "船橋",
+      "distance": 2400,
+      "surface": "ダート",
+      "direction": "左回り",
+      "season": "冬",
+      "weather": "ランダム",
+      "going": "ランダム"
+    },
+    "characters": [],
+    "notes": "2/17開催",
+    "savedAt": "2026-12-31T20:56:13.712Z"
+  },
+  {
+    "id": "training_1798750573715_zuqnr",
+    "month": "2027-03",
+    "title": "安田記念チャンミ",
+    "status": "not_started",
+    "eventType": "champions",
+    "raceCondition": {
+      "location": "東京",
+      "distance": 1600,
+      "surface": "芝",
+      "direction": "左回り",
+      "season": "春",
+      "weather": "晴",
+      "going": "良"
+    },
+    "characters": [],
+    "notes": "3月下旬開催・デバフなし",
+    "savedAt": "2026-12-31T20:56:13.712Z"
+  },
+  {
+    "id": "training_1798750573716_u4zje",
+    "month": "2027-04",
+    "title": "4月チャンミCLASSIC",
+    "status": "not_started",
+    "eventType": "champions",
+    "raceCondition": {
+      "location": "",
+      "distance": null,
+      "surface": "芝",
+      "direction": "右回り",
+      "season": "春",
+      "weather": "晴",
+      "going": "良"
+    },
+    "characters": [],
+    "notes": "4月下旬開催・芝中距離（詳細未定）",
+    "savedAt": "2026-12-31T20:56:13.712Z"
+  },
+  {
+    "id": "training_1798750573717_3no14",
+    "month": "2027-05",
+    "title": "5月LoH",
+    "status": "not_started",
+    "eventType": "loh",
+    "raceCondition": {
+      "location": "",
+      "distance": null,
+      "surface": "芝",
+      "direction": "右回り",
+      "season": "春",
+      "weather": "ランダム",
+      "going": "ランダム"
+    },
+    "characters": [],
+    "notes": "5月下旬開催・芝長距離（詳細未定）",
+    "savedAt": "2026-12-31T20:56:13.712Z"
+  },
+  {
+    "id": "training_1798750573718_319zw",
+    "month": "2027-06",
+    "title": "6月チャンミCLASSIC",
+    "status": "not_started",
+    "eventType": "champions",
+    "raceCondition": {
+      "location": "",
+      "distance": null,
+      "surface": "芝",
+      "direction": "右回り",
+      "season": "夏",
+      "weather": "晴",
+      "going": "良"
+    },
+    "characters": [],
+    "notes": "6月下旬開催・芝中距離・デバフなし（詳細未定）",
+    "savedAt": "2026-12-31T20:56:13.712Z"
+  },
+  {
+    "id": "training_1794763407390_aee5c",
+    "month": "2026-11",
+    "title": "菊花賞LoH",
+    "status": "done",
+    "eventType": "loh",
+    "raceCondition": {
+      "location": "京都",
+      "distance": 3000,
+      "surface": "芝",
+      "direction": "右回り",
+      "season": "秋",
+      "weather": "晴",
+      "going": "良"
+    },
+    "characters": [
+      {
+        "id": "uma_1789507346863_pg2yu",
+        "name": "セイウンスカイ"
+      }
+    ],
+    "notes": "",
+    "savedAt": "2026-12-29T19:38:21.202Z"
+  },
+  {
     "id": "training_1790405415344_qu91h",
     "month": "2026-09",
     "title": "ロンシャンチャンミ",
@@ -30,30 +200,6 @@
     ],
     "notes": "",
     "savedAt": "2026-12-29T19:38:10.432Z"
-  },
-  {
-    "id": "training_1794763407390_aee5c",
-    "month": "2026-11",
-    "title": "菊花賞LoH",
-    "status": "done",
-    "eventType": "loh",
-    "raceCondition": {
-      "location": "京都",
-      "distance": 3000,
-      "surface": "芝",
-      "direction": "右回り",
-      "season": "秋",
-      "weather": "晴",
-      "going": "良"
-    },
-    "characters": [
-      {
-        "id": "uma_1789507346863_pg2yu",
-        "name": "セイウンスカイ"
-      }
-    ],
-    "notes": "",
-    "savedAt": "2026-12-29T19:38:21.202Z"
   },
   {
     "id": "training_1790404979348_kdmk5",
@@ -259,138 +405,5 @@
     ],
     "notes": "",
     "savedAt": "2026-09-26T18:22:34.672Z"
-  },
-  {
-    "id": "training_1798750573712_ya27g",
-    "month": "2027-01",
-    "title": "ジャパンカップチャンミ",
-    "status": "not_started",
-    "eventType": "champions",
-    "raceCondition": {
-      "location": "東京",
-      "distance": 2400,
-      "surface": "芝",
-      "direction": "左回り",
-      "season": "冬",
-      "weather": "晴",
-      "going": "良"
-    },
-    "characters": [],
-    "notes": "1/7開催",
-    "savedAt": "2026-12-31T20:56:13.712Z"
-  },
-  {
-    "id": "training_1798750573713_agayv",
-    "month": "2027-01",
-    "title": "有馬記念チャンミ",
-    "status": "not_started",
-    "eventType": "champions",
-    "raceCondition": {
-      "location": "中山",
-      "distance": 2500,
-      "surface": "芝",
-      "direction": "右回り",
-      "season": "冬",
-      "weather": "晴",
-      "going": "良"
-    },
-    "characters": [],
-    "notes": "1/26開催（旧12月チャンミ）",
-    "savedAt": "2026-12-31T20:56:13.712Z"
-  },
-  {
-    "id": "training_1798750573714_idg2v",
-    "month": "2027-02",
-    "title": "船橋LoH",
-    "status": "not_started",
-    "eventType": "loh",
-    "raceCondition": {
-      "location": "船橋",
-      "distance": 2400,
-      "surface": "ダート",
-      "direction": "左回り",
-      "season": "冬",
-      "weather": "ランダム",
-      "going": "ランダム"
-    },
-    "characters": [],
-    "notes": "2/17開催",
-    "savedAt": "2026-12-31T20:56:13.712Z"
-  },
-  {
-    "id": "training_1798750573715_zuqnr",
-    "month": "2027-03",
-    "title": "安田記念チャンミ",
-    "status": "not_started",
-    "eventType": "champions",
-    "raceCondition": {
-      "location": "東京",
-      "distance": 1600,
-      "surface": "芝",
-      "direction": "左回り",
-      "season": "春",
-      "weather": "晴",
-      "going": "良"
-    },
-    "characters": [],
-    "notes": "3月下旬開催・デバフなし",
-    "savedAt": "2026-12-31T20:56:13.712Z"
-  },
-  {
-    "id": "training_1798750573716_u4zje",
-    "month": "2027-04",
-    "title": "4月チャンミCLASSIC",
-    "status": "not_started",
-    "eventType": "champions",
-    "raceCondition": {
-      "location": "",
-      "distance": null,
-      "surface": "芝",
-      "direction": "右回り",
-      "season": "春",
-      "weather": "晴",
-      "going": "良"
-    },
-    "characters": [],
-    "notes": "4月下旬開催・芝中距離（詳細未定）",
-    "savedAt": "2026-12-31T20:56:13.712Z"
-  },
-  {
-    "id": "training_1798750573717_3no14",
-    "month": "2027-05",
-    "title": "5月LoH",
-    "status": "not_started",
-    "eventType": "loh",
-    "raceCondition": {
-      "location": "",
-      "distance": null,
-      "surface": "芝",
-      "direction": "右回り",
-      "season": "春",
-      "weather": "ランダム",
-      "going": "ランダム"
-    },
-    "characters": [],
-    "notes": "5月下旬開催・芝長距離（詳細未定）",
-    "savedAt": "2026-12-31T20:56:13.712Z"
-  },
-  {
-    "id": "training_1798750573718_319zw",
-    "month": "2027-06",
-    "title": "6月チャンミCLASSIC",
-    "status": "not_started",
-    "eventType": "champions",
-    "raceCondition": {
-      "location": "",
-      "distance": null,
-      "surface": "芝",
-      "direction": "右回り",
-      "season": "夏",
-      "weather": "晴",
-      "going": "良"
-    },
-    "characters": [],
-    "notes": "6月下旬開催・芝中距離・デバフなし（詳細未定）",
-    "savedAt": "2026-12-31T20:56:13.712Z"
   }
 ]
