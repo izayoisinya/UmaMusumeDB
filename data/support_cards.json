@@ -2332,5 +2332,34 @@
     ],
     "notes": "",
     "savedAt": "2026-12-29T19:27:15.828Z"
+  },
+  {
+    "id": "support_1798882337060_6rdji",
+    "name": "吾妻",
+    "imagePath": null,
+    "types": [
+      "friend"
+    ],
+    "skills": [],
+    "eventSkills": [
+      {
+        "name": "快速",
+        "type": "normal"
+      },
+      {
+        "name": "神速",
+        "type": "gold"
+      },
+      {
+        "name": "末脚",
+        "type": "normal"
+      },
+      {
+        "name": "弧を描いて",
+        "type": "normal"
+      }
+    ],
+    "notes": "",
+    "savedAt": "2027-01-02T09:32:17.060Z"
   }
 ]

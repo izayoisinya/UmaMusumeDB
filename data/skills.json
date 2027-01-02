@@ -9516,5 +9516,20 @@
     "distances": [],
     "notes": "",
     "savedAt": "2026-12-31T19:16:35.027Z"
+  },
+  {
+    "id": "skill_1798882337060_cyea4",
+    "name": "弧を描いて",
+    "effect": "",
+    "categories": [
+      "speed"
+    ],
+    "rarities": [
+      "R"
+    ],
+    "styles": [],
+    "distances": [],
+    "notes": "",
+    "savedAt": "2027-01-02T09:32:17.060Z"
   }
 ]
